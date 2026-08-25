@@ -46,3 +46,19 @@ locally -- same scripts, no piping to bash.
 
 - Omarchy Quattro (the `omarchy-shell` / Quickshell-based version)
 - `qs` (Quickshell CLI), which Omarchy already ships
+
+## Theme-bound install (optional)
+
+Both installers above are permanent: once the lock plugin is cloned and the
+launcher is in `~/.local/bin`, they stay in place no matter which Omarchy
+theme is active.
+
+If you would rather have them follow the theme, the matching theme repo
+([omarchy-spiderverse-theme](https://github.com/axelfrache/omarchy-spiderverse-theme))
+now ships the same files as a theme payload, driven by
+[omatheme](https://github.com/jorisdev/omatheme): selecting the Spiderverse
+theme installs the launcher and overlays the lock screen, and selecting any
+other theme restores Omarchy's own.
+
+Same files, same result — the difference is only whether the install is
+permanent or bound to the theme. Nothing here changes for the one-shot path.
